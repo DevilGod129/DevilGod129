@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=devilgod129&label=Profile%20views&color=0e75b6&style=flat" alt="devilgod129" /> </p>
 
-- 🌱 I’m currently learning **Backend development....**
+- 🌱 I’m currently learning **Backend development.... and AI**
 
 - 📫 How to reach me **paudelprasun@gmail.com**
 
